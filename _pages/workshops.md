@@ -4,11 +4,6 @@ permalink: '/teaching/'
 layout: list
 categories: "teaching,workshop"
 ---
-
-<div class="list-section">Workshops:</div>
-
-Usually developed within exhibitions or festivals, where the process resulted in collective collaborative pieces:
-
 <div class="list-section">Courses:</div>
 
 Data Visualization Studio/Thesis @ Parsons  
@@ -45,3 +40,7 @@ Designing Generative Experiences @ SHIFTA / Elisava
 [Summer 2024](https://genxp-2406.github.io/){:target="_blank"},
 [Fall 2024](https://genxp-2411.github.io/){:target="_blank"},
 [Summer 2025](https://genxp-2506.github.io/){:target="_blank"}
+
+<div class="list-section">Workshops:</div>
+
+Usually developed within exhibitions or festivals, where the process resulted in collective collaborative pieces:
